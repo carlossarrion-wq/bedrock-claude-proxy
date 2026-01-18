@@ -1,0 +1,11 @@
+vendor
+tests
+.git
+.idea
+.env
+.env.example
+searxng
+*.md
+LICENSE
+*.exe
+*.db
